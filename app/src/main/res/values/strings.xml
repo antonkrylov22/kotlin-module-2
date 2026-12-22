@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Практикум Kotlin</string>
+    <string name="compose_definition">Jetpack Compose — это современный набор инструментов для создания пользовательского интерфейса (UI) на Android, разработанный Google</string>
+    <string name="hello_name">Привет, %1$s!</string>
+    <string name="hello_missing">Имя не задано</string>
+</resources>
